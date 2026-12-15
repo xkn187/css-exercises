@@ -1,1 +1,19 @@
 /* Add CSS Styling */
+.odd {
+    background-color:  #f08080;
+    font-family:'Verdana', 'DejaVu sans', sans-serif;
+}
+
+#numbertwo {
+    font-size: 36px;
+    color: #0000ff;
+}
+
+.font-24 {
+    font-size: 24px;
+}
+
+#n4 {
+    background-color: #90ee90;
+    font-weight: bold;
+}
